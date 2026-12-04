@@ -32,15 +32,6 @@
 
 <h2>Proof at a glance</h2>
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>6</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>346</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>4</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
 <p align="center">
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ardaemek"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=ardaemek&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F62177779%3Fv%3D4&v=recruiter-stats-1&mode=light" />
@@ -75,16 +66,6 @@
   <img src="https://www.gitskins.com/api/section/stack?username=ardaemek&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F62177779%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Arda technology stack" />
 </picture>
 </p>
-
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Go</strong><br /><sub>36% of public code</sub></td>
-<td width="20%" align="center"><strong>Java</strong><br /><sub>30% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>15% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>14% of public code</sub></td>
-<td width="20%" align="center"><strong>C++</strong><br /><sub>4% of public code</sub></td>
-</tr>
-</table>
 
 <h2>Consistency signal</h2>
 
