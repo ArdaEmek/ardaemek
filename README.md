@@ -1,0 +1,96 @@
+<div align="center">
+
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · ardaemek</sub></p>
+<h1>Arda</h1>
+<h2>Backend or systems engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+
+<p><a href="https://github.com/ardaemek">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/62177779?v=4" width="180" alt="Arda GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Go · Java · Python</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>6 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>346 contributions · 47 active days</p></td>
+</tr>
+</table>
+
+<p><sub>Building useful software and sharing the work in public.</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>6</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>346</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ardaemek"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=ardaemek&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F62177779%3Fv%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=ardaemek&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F62177779%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Arda GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=ardaemek&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F62177779%3Fv%3D4&repos=ardaemek%2Fray-casting%2Cardaemek%2FJasper&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=ardaemek&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F62177779%3Fv%3D4&repos=ardaemek%2Fray-casting%2Cardaemek%2FJasper&v=recruiter-projects-1&mode=dark" width="100%" alt="Arda selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/ArdaEmek/Jasper">Jasper</a></h3>
+<p>S3 compatible object storage/p>
+<p><sub>Go · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/ArdaEmek/Jasper">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=ardaemek&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F62177779%3Fv%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=ardaemek&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F62177779%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Arda technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Go</strong><br /><sub>36% of public code</sub></td>
+<td width="20%" align="center"><strong>Java</strong><br /><sub>30% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>15% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>14% of public code</sub></td>
+<td width="20%" align="center"><strong>C++</strong><br /><sub>4% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ardaemek&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F62177779%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=ardaemek&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F62177779%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Arda contribution activity" />
+</picture>
+</p>
